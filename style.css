@@ -1,0 +1,41 @@
+body {
+  background-color: coral;
+}
+
+.head {
+  color: darkblue;
+}
+
+#bglime {
+  background-color: lime;
+}
+
+/* दुसऱ्या heading मधील मजकूर लाल करा */
+h2.head {
+  color: red;
+}
+
+/* सर्व paragraph मजकूर पांढरा */
+p {
+  color: white;
+}
+
+/* दुसऱ्या paragraph मधील मजकूर हिरवा */
+#para {
+  color: green;
+}
+
+/* दुसऱ्या paragraph मधील मजकूर काळा आणि मोठा */
+p#para {
+  color: black;
+  font-size: 20px;
+}
+
+/* class किंवा id न वापरता "here" लिंक निवडा */
+a {
+  color: red;
+}
+
+li a {
+  color: red;
+}
